@@ -490,7 +490,7 @@ env:
 
 ### Prerequisites
 
-- Go 1.27.1+
+- Go 1.27.5+
 - Docker
 - Kind (for integration tests)
 - Pre-commit hooks (recommended)

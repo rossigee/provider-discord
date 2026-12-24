@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+## v0.17.2 (2026-12-25)
+
+### Fixed
+- ProviderConfig reconciler skips status writes when nothing changed, so no-op reconciles no longer re-trigger themselves.
+
+### Changed
+- Built with Go 1.27.5 (previously 1.27.4) to clear govulncheck stdlib findings.
+- Bumped Go module dependencies (OpenTelemetry and controller-runtime). Crossplane runtime remains on the rossigee fork `v2.5.0-dev-5`.
+- Build submodule tracks `rossigee-lint-fixes`.
+
+### Tests
+- Added ProviderConfig controller tests.
+
 ## v0.17.1 (2026-11-23)
 
 ### Fixed
